@@ -1,0 +1,41 @@
+body {
+    background-color: #ca2e89;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: #38c22b;
+}
+
+
+/* 1. Estilo general para todos los li dentro de ul */
+ul li {
+    font-size: 18px;
+    font-weight: bold;
+    color: gray; /* Color por defecto si alguno no tuviera clase */
+}
+
+/* 2. Colores específicos usando las clases (empiezan con punto .) */
+.item-verde {
+    color: #2ecc71; /* Verde */
+}
+
+.item-azul {
+    color: #3498db; /* Azul */
+}
+
+.item-rojo {
+    color: #e74c3c; /* Rojo */
+}
+
+.item-amarillo {
+    color: #f1c40f; /* Amarillo */
+}
+
+.item-morado {
+    color: #9b59b6; /* Morado */
+}
